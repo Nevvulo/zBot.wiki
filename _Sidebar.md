@@ -1,4 +1,4 @@
-[Home](https://github.com/zBlakee/Xail-Bot/wiki)
+## **[Home](https://github.com/zBlakee/Xail-Bot/wiki)**
 ## Commands
 [User Commands](https://github.com/zBlakee/Xail-Bot/wiki/User-Commands)  
 
